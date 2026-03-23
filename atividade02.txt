@@ -1,0 +1,182 @@
+Microsoft Windows [versão 10.0.19045.6466]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\PC_Caua>cd C:\Users\PC_Caua\Desktop\laboratorios-ihcux
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux>mkdir LabDotnet
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux>cd LabDotnet
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet>dotnet new console -n OlaMundo
+O modelo "Aplicativo do Console" foi criado com êxito.
+
+Processando ações pós-criação...
+Restaurando C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo\OlaMundo.csproj:
+A restauração foi bem-sucedida.
+
+
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9DAC-BD20
+
+ Pasta de C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet
+
+22/03/2026  21:34    <DIR>          .
+22/03/2026  21:34    <DIR>          ..
+22/03/2026  21:34    <DIR>          OlaMundo
+               0 arquivo(s)              0 bytes
+               3 pasta(s)   10.813.325.312 bytes disponíveis
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet>cd OlaMundo
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet run
+Hello, World!
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new list
+Esses modelos correspondem à sua entrada:
+
+Nome do modelo      Nome Curto                    Idioma      Tags
+------------------  ----------------------------  ----------  ----------------------------------
+API Web do ASP....  webapi                        [C#],F#     Web/Web API/API/Service
+Aplicativo Autô...  blazorwasm                    [C#]        Web/Blazor/WebAssembly/PWA
+Aplicativo do C...  console                       [C#],F#,VB  Common/Console
+Aplicativo do W...  winforms                      [C#],VB     Common/WinForms
+Aplicativo Web ...  blazor                        [C#]        Web/Blazor/WebAssembly
+Aplicativo Web ...  mvc                           [C#],F#     Web/MVC
+Aplicativo Web ...  webapp,razor                  [C#]        Web/MVC/Razor Pages
+Aplicativo WPF      wpf                           [C#],VB     Common/WPF
+Arquivo de Buff...  proto                                     Web/gRPC
+Arquivo de Conf...  webconfig                                 Config
+arquivo de dotn...  gitignore,.gitignore                      Config
+Arquivo de mani...  tool-manifest                             Config
+Arquivo de Solução  sln,solution                              Solution
+Arquivo EditorC...  editorconfig,.editorconfig                Config
+arquivo gitattr...  gitattributes,.gitattributes              Config
+arquivo global....  globaljson,global.json                    Config
+Arquivo MSBuild...  buildprops                                MSBuild/props
+Arquivo MSBuild...  buildtargets                              MSBuild/props
+Arquivo MSBuild...  packagesprops                             MSBuild/packages/props/CPM
+ASP.NET Core AP...  webapiaot                     [C#]        Web/Web API/API/Service
+ASP.NET Core Vazio  web                           [C#],F#     Web/Empty
+Biblioteca de C...  classlib                      [C#],F#,VB  Common/Library
+Biblioteca de C...  winformslib                   [C#],VB     Common/WinForms
+Biblioteca de C...  razorclasslib                 [C#]        Web/Razor/Library
+Biblioteca de C...  wpflib                        [C#],VB     Common/WPF
+Biblioteca de C...  wpfusercontrollib             [C#],VB     Common/WPF
+Biblioteca de C...  winformscontrollib            [C#],VB     Common/WinForms
+Biblioteca de C...  wpfcustomcontrollib           [C#],VB     Common/WPF
+Classe              class                         [C#],VB     Common
+Classe de teste...  mstest-class                  [C#],F#,VB  Test/MSTest
+Componente Razor    razorcomponent                [C#]        Web/ASP.NET
+Configuração do...  nugetconfig,nuget.config                  Config
+Controlador de API  apicontroller                 [C#]        Web/ASP.NET
+Controlador MVC     mvccontroller                 [C#]        Web/ASP.NET
+Enumeração          enum                          [C#],VB     Common
+Exibição do Razor   view                          [C#]        Web/ASP.NET
+Gravar              record                        [C#]        Common
+Interface           interface                     [C#],VB     Common
+Item de Teste N...  nunit-test                    [C#],F#,VB  Test/NUnit
+MVC ViewImports     viewimports                   [C#]        Web/ASP.NET
+MVC ViewStart       viewstart                     [C#]        Web/ASP.NET
+Projeto de Test...  mstest                        [C#],F#,VB  Test/MSTest/Desktop/Web
+Projeto de Test...  mstest-playwright             [C#]        Test/MSTest/Playwright/Desktop/Web
+Projeto de Test...  nunit                         [C#],F#,VB  Test/NUnit/Desktop/Web
+Projeto de Test...  nunit-playwright              [C#]        Test/NUnit/Playwright/Desktop/Web
+Projeto de Test...  xunit                         [C#],F#,VB  Test/xUnit/Desktop/Web
+Página Razor        page                          [C#]        Web/ASP.NET
+Serviço de Trab...  worker                        [C#],F#     Common/Worker/Web
+Serviço gRPC do...  grpc                          [C#]        Web/gRPC/API/Service
+Struct              struct,structure              [C#],VB     Common
+
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora webapi
+Erro: Opções inválidas:
+webapi
+   'webapi' não é uma opção válida.
+
+Para obter mais informações, execute:
+   dotnet new console -h
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#127
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora -f net8.0
+Erro: Opções inválidas:
+-f net8.0
+   'net8.0' não é um valor válido para '-f'. Os valores possíveis são:
+      net10.0   - Net10.0 de destino
+
+Para obter mais informações, execute:
+   dotnet new console -h
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#127
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora -f
+Erro: Opções inválidas:
+-f
+   '' não é um valor válido para '-f'. Os valores possíveis são:
+      net10.0   - Net10.0 de destino
+
+Para obter mais informações, execute:
+   dotnet new console -h
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#127
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora -f net8.0
+Erro: Opções inválidas:
+-f net8.0
+   'net8.0' não é um valor válido para '-f'. Os valores possíveis são:
+      net10.0   - Net10.0 de destino
+
+Para obter mais informações, execute:
+   dotnet new console -h
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#127
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora -f
+Erro: Opções inválidas:
+-f
+   '' não é um valor válido para '-f'. Os valores possíveis são:
+      net10.0   - Net10.0 de destino
+
+Para obter mais informações, execute:
+   dotnet new console -h
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#127
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora.webapi
+O modelo "Aplicativo do Console" foi criado com êxito.
+
+Processando ações pós-criação...
+Restaurando C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo\Calculadora.webapi\Calculadora.webapi.csproj:
+A restauração foi bem-sucedida.
+
+
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>notepad Calculadora.csproj
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>notepad Calculadora.webapi
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>notepad Calculadora.webapi
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>dotnet new console -n Calculadora.csproj
+Não foi possível criar o modelo "Aplicativo do Console".
+Falha ao criar o modelo.
+Detalhes: Cannot create 'C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo\Calculadora.csproj' because a file or directory with the same name already exists.
+
+
+Para obter detalhes sobre o código de saída, consulte https://aka.ms/templating-exit-codes#100
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>notepad Calculadora.csproj
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo><TargetFramework>
+A sintaxe do comando está incorreta.
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet\OlaMundo>cd ..
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet><TargetFramework>
+A sintaxe do comando está incorreta.
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet>notepad Calculadora.csproj
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux\LabDotnet>
